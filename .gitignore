@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+post/out/
+dist/
+*.rvt
+*.rfa

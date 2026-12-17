@@ -1,0 +1,8 @@
+{
+  "_help": "Edit and save. Restart not needed. support_email: where bug reports go (opens the user's email). issues_url: a web page for reports instead (e.g. a GitHub issues or form link). snapshot_folder: one shared folder for all issues (e.g. a project server path); empty = next to the central model or the model file. Cloud sizes are on paper, in mm.",
+  "support_email": "",
+  "issues_url": "",
+  "snapshot_folder": "",
+  "cloud_pad_paper_mm": 6,
+  "cloud_min_paper_mm": 25
+}

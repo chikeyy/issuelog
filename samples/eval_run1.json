@@ -1,0 +1,58 @@
+{
+ "model_route": {
+  "truth": 9,
+  "found": 9,
+  "hit": 9,
+  "missed": [],
+  "extra": 0,
+  "recall": 1.0,
+  "precision": 1.0
+ },
+ "summary": {
+  "primary": 9,
+  "secondary": 53,
+  "on_sheets": 9,
+  "added": 1,
+  "removed": 1,
+  "modified": 7
+ },
+ "pdf_vector": {
+  "exported": 42,
+  "true_sheets": 39,
+  "flagged": 36,
+  "hit": 35,
+  "recall": 0.8974358974358975,
+  "precision": 0.9722222222222222,
+  "missed": [
+   "A901",
+   "A903",
+   "A904",
+   "G103"
+  ],
+  "false": [
+   "G000"
+  ],
+  "areas": 179,
+  "revit_clouds": 100,
+  "revit_clouds_covered": 42
+ },
+ "pdf_raster": {
+  "exported": 42,
+  "true_sheets": 39,
+  "flagged": 37,
+  "hit": 36,
+  "recall": 0.9230769230769231,
+  "precision": 0.972972972972973,
+  "missed": [
+   "A304",
+   "A307",
+   "G103"
+  ],
+  "false": [
+   "G000"
+  ],
+  "areas": 78,
+  "revit_clouds": 100,
+  "revit_clouds_covered": 39
+ }
+}
